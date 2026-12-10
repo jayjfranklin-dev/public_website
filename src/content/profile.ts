@@ -63,7 +63,7 @@ export const profile = {
 
   /** Shown at the top of Selected work. */
   workNote:
-    "Most of my work happens inside organizations, not on the public record. It's the systems, workflows, and processes that move an entire organization forward, usually as part of a broader ecosystem of research teams, partners, and vendors. Much of it is covered by federal rules, confidentiality agreements, or proprietary IP that limit what I can share publicly. The case studies here are the few I can talk about openly. They show how I lead, not the full scope of it, and I'm glad to go deeper in conversation where I can.",
+    "Most of my work is internal operations, not public-facing, and much of it is subject to confidentiality. It's the systems, workflows, and processes that move an entire organization forward, usually as part of a broader ecosystem of research teams, partners, and vendors, and it's covered by federal rules, confidentiality agreements, or proprietary IP that limit what I can share publicly. The case studies here are the few I can talk about openly. They show how I lead, not the full scope of it, and I'm glad to go deeper in conversation where I can.",
 
   stats: [
     { value: "20+", label: "years building technology for science and engineering" },
