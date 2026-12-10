@@ -29,23 +29,23 @@ export type Project = {
 
 export const profile = {
   name: "Jay Franklin",
-  title: "AI, HPC & Infrastructure Leader",
+  title: "AI & Technology Strategy Leader",
   role: "Director / Division Chief · AI, Data, HPC & Infrastructure · NIST",
   tagline:
-    "I build AI, high-performance computing, and infrastructure capability for science-driven organizations. Hands-on infrastructure, not strategy decks.",
+    "I set AI and technology strategy for science-driven organizations and lead the change that makes it real, grounded in the HPC, data, and infrastructure that strategy depends on.",
   now: "Now: leading AI, data, HPC, lab automation, and infrastructure services for NIST's research labs.",
 
   about: [
-    "I build the AI and computing foundations that science runs on. Today I'm Director and Division Chief for AI, Data, HPC, Lab Automation & Infrastructure at NIST, within the Research Services Office of the Office of Information Systems Management, where my division serves the institute's research labs.",
+    "I set the AI and technology strategy that science-driven organizations run on, and lead the organizational change to deliver it. Today I'm Director and Division Chief for AI, Data, HPC, Lab Automation & Infrastructure at NIST, within the Research Services Office of the Office of Information Systems Management, where my division serves the institute's research labs.",
     "Before NIST I was Global Head of IT at Quantinuum, where I delivered the IT architecture for the world's first hybrid quantum supercomputer, integrated with Japan's Fugaku, and designed a dedicated AI HPC environment. Before that I spent eleven years building CU Boulder's engineering IT from the ground up.",
-    "I do my best work on hard problems, with room to be creative and a capable team around me. I make decisions, build the thing, and hold it to a high bar for security and governance.",
+    "I do my best work on hard problems, with room to be creative and a capable team around me. I set direction, make the call, and hold the work to a high bar for security and governance.",
   ],
 
   /** How Jay works. Shown as cards under About. */
   principles: [
     {
-      title: "Build, don't just plan",
-      body: "AI strategy is only as good as the platform underneath it. I've designed and run that platform at NIST, Quantinuum, and CU Boulder.",
+      title: "Strategy that ships",
+      body: "Strategy only matters when the organization can deliver it. I pair direction-setting with the systems, processes, and infrastructure to carry it through, as I have at NIST, Quantinuum, and CU Boulder.",
     },
     {
       title: "Autonomy and strong teams",
@@ -60,6 +60,10 @@ export const profile = {
       body: "Security, compliance, and AI governance are built in from day one. I've owned CIS, ISO, GDPR, and NIST frameworks for sensitive data.",
     },
   ],
+
+  /** Shown at the top of Selected work. */
+  workNote:
+    "Most of my work is internal operations, not public-facing, and much of it is subject to confidentiality. It's the systems, workflows, and processes that move an entire organization forward, usually as part of a broader ecosystem of research teams, partners, and vendors, and it's covered by federal rules, confidentiality agreements, or proprietary IP that limit what I can share publicly. The case studies here are the few I can talk about openly. They show how I lead, not the full scope of it, and I'm glad to go deeper in conversation where I can.",
 
   stats: [
     { value: "20+", label: "years building technology for science and engineering" },
@@ -269,7 +273,7 @@ export const profile = {
           ],
         },
         {
-          heading: "What I built",
+          heading: "What I led",
           body: [
             "I designed and planned a dedicated AI HPC environment and integrated AI-driven tools into IT operations. Around it, I redesigned global hybrid cloud, SD-WAN, and edge infrastructure to separate and secure production, development, and research environments.",
             "I scaled the team from 11 to 30 in 14 months, founded the IT program management office, and moved service delivery onto ITIL practices with ServiceNow.",
