@@ -30,12 +30,12 @@ export type Project = {
 export const profile = {
   name: "J. Franklin",
   title: "Research Computing & AI Executive",
-  role: "Director, Research Services Office · NIST",
+  role: "Director & Division Chief, Research Services Office · NIST",
   tagline:
     "I lead the computing, data, and AI infrastructure behind world-class science: from high-performance computing at NIST to a hybrid quantum–supercomputing system built with RIKEN.",
 
   about: [
-    "I'm the Director of the Research Services Office at the National Institute of Standards and Technology (NIST), where I oversee high-performance computing and laboratory automation, the Research Data and Computing Office, and Infrastructure Services, and lead the AI Enablement team that brings operational AI to the institute.",
+    "I'm the Director and Division Chief of the Research Services Office at the National Institute of Standards and Technology (NIST), where I oversee high-performance computing and laboratory automation, the Research Data and Computing Office, and Infrastructure Services, and lead the AI Enablement team that brings operational AI to the institute.",
     "Over 20+ years I've built technology organizations for scientific research and engineering institutions. At Quantinuum I was Global Head of IT and designed the architecture and infrastructure behind the world's first hybrid quantum supercomputer, a $50M program integrated with Japan's Fugaku. At CU Boulder's College of Engineering and Applied Science I ran IT for 11,000+ users and oversaw TeachEngineering.org, which reaches more than 4 million people a year.",
     "I'm a systems thinker. I look for strategies that line up today's work with tomorrow's goals, and I'm not satisfied by the status quo: real innovation usually gets stalled by what's comfortable. For more than a decade my focus has been impact, replacing operational stasis with ecosystems that are flexible, scalable, and aligned to the mission.",
   ],
@@ -68,7 +68,7 @@ export const profile = {
 
   experience: [
     {
-      role: "Director, Research Services Office",
+      role: "Director & Division Chief, Research Services Office",
       org: "National Institute of Standards and Technology (NIST)",
       start: "May 2026",
       end: "Present",
