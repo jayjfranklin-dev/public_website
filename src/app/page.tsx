@@ -31,15 +31,6 @@ export default async function Home() {
         </div>
       </section>
 
-      <section id="work" className="mx-auto max-w-6xl px-6 py-24">
-        <SectionHeading
-          eyebrow="Selected work"
-          title="Programs I've led"
-          intro="A few of the platforms and programs I'm proudest of. Each one has a short case study."
-        />
-        <ProjectGrid />
-      </section>
-
       <section id="experience" className="mx-auto max-w-6xl px-6 py-24">
         <div className="grid gap-12 lg:grid-cols-[1fr_1.6fr]">
           <div className="lg:sticky lg:top-28 lg:self-start">
@@ -53,6 +44,15 @@ export default async function Home() {
           </div>
           <Timeline />
         </div>
+      </section>
+
+      <section id="work" className="mx-auto max-w-6xl px-6 py-24">
+        <SectionHeading
+          eyebrow="Selected work"
+          title="Programs I've led"
+          intro="A few of the platforms and programs I'm proudest of. Each one has a short case study."
+        />
+        <ProjectGrid />
       </section>
 
       <section id="skills" className="mx-auto max-w-6xl px-6 py-24">
