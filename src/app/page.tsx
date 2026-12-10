@@ -29,15 +29,15 @@ export default async function Home() {
             ))}
           </Reveal>
         </div>
-      </section>
-
-      <section id="work" className="mx-auto max-w-6xl px-6 py-24">
-        <SectionHeading
-          eyebrow="Selected work"
-          title="Programs I've led"
-          intro="A few of the platforms and programs I'm proudest of. Each one has a short case study."
-        />
-        <ProjectGrid />
+        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {profile.principles.map((pr, i) => (
+            <Reveal key={pr.title} delay={i * 0.06} className="card p-6">
+              <span className="font-mono text-xs text-cyan">0{i + 1}</span>
+              <h3 className="mt-3 font-semibold text-white">{pr.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-zinc-400">{pr.body}</p>
+            </Reveal>
+          ))}
+        </div>
       </section>
 
       <section id="experience" className="mx-auto max-w-6xl px-6 py-24">
@@ -55,9 +55,18 @@ export default async function Home() {
         </div>
       </section>
 
+      <section id="work" className="mx-auto max-w-6xl px-6 py-24">
+        <SectionHeading
+          eyebrow="Selected work"
+          title="Programs I've led"
+          intro="A few of the platforms and programs I'm proudest of. Each one has a short case study."
+        />
+        <ProjectGrid />
+      </section>
+
       <section id="skills" className="mx-auto max-w-6xl px-6 py-24">
         <SectionHeading eyebrow="Capabilities" title="What I bring" />
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {profile.skills.map((g, i) => (
             <Reveal key={g.group} delay={i * 0.08} className="card p-7">
               <h3 className="font-mono text-xs uppercase tracking-[0.2em] text-cyan">{g.group}</h3>
@@ -68,6 +77,23 @@ export default async function Home() {
                   </li>
                 ))}
               </ul>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      <section id="conferences" className="mx-auto max-w-6xl px-6 py-24">
+        <SectionHeading eyebrow="Conferences" title="In the room" intro="Industry gatherings where I compare notes with peers on where infrastructure, cloud, and AI are heading." />
+        <div className="grid gap-6 md:grid-cols-3">
+          {profile.conferences.map((c, i) => (
+            <Reveal key={c.name} delay={i * 0.08} className="card flex h-full flex-col p-7">
+              <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.2em]">
+                <span className="text-cyan">{c.date}</span>
+                <span className="text-zinc-500">{c.location}</span>
+              </div>
+              <h3 className="mt-5 text-xl font-semibold text-white">{c.name}</h3>
+              <p className="mt-1 text-sm text-violet">{c.host}</p>
+              <p className="mt-4 text-[15px] leading-relaxed text-zinc-400">{c.focus}</p>
             </Reveal>
           ))}
         </div>
