@@ -33,5 +33,5 @@ export const site = {
   resumePath: "",
 
   /** Shown in the footer. Federal employees typically state that views are their own. */
-  disclaimer: "Views expressed here are my own and do not represent NIST or the U.S. government.",
+  disclaimer: "Views expressed here are my own and do not represent or imply endorsement by NIST or the U.S. government.",
 };
