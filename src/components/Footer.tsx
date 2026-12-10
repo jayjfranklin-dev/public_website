@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { profile } from "@/content/profile";
+import { site } from "@/content/site";
 import { SocialLinks } from "./SocialLinks";
 
 export function Footer() {
@@ -16,6 +17,9 @@ export function Footer() {
         </div>
         <SocialLinks />
       </div>
+      {site.disclaimer && (
+        <p className="mx-auto max-w-6xl px-6 pb-8 text-center text-xs text-zinc-600 sm:text-left">{site.disclaimer}</p>
+      )}
     </footer>
   );
 }

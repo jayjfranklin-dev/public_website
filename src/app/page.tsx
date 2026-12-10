@@ -22,7 +22,7 @@ export default async function Home() {
 
       <section id="about" className="mx-auto max-w-6xl px-6 py-24">
         <div className="grid gap-12 lg:grid-cols-[1fr_1.4fr]">
-          <SectionHeading eyebrow="About" title="Leadership for technology that has to work." />
+          <SectionHeading eyebrow="About" title="Infrastructure for discovery." />
           <Reveal className="space-y-6 text-lg leading-relaxed text-zinc-300">
             {profile.about.map((p) => (
               <p key={p.slice(0, 24)}>{p}</p>
@@ -44,9 +44,12 @@ export default async function Home() {
         <div className="grid gap-12 lg:grid-cols-[1fr_1.6fr]">
           <div className="lg:sticky lg:top-28 lg:self-start">
             <SectionHeading eyebrow="Experience" title="Career" intro="The roles behind the work." />
-            <a href={site.resumePath} className="text-sm text-violet hover:text-white">
-              Full resume (PDF) →
-            </a>
+            <p className="text-sm text-zinc-500">{profile.education}</p>
+            {site.resumePath && (
+              <a href={site.resumePath} className="mt-4 inline-block text-sm text-violet hover:text-white">
+                Full resume (PDF) →
+              </a>
+            )}
           </div>
           <Timeline />
         </div>
@@ -83,7 +86,7 @@ export default async function Home() {
       <section id="contact" className="mx-auto max-w-6xl px-6 py-24">
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
-            <SectionHeading eyebrow="Contact" title="Let's talk." intro="For leadership roles, advisory work, speaking, or a good conversation about hard technical programs." />
+            <SectionHeading eyebrow="Contact" title="Let's talk." intro="For speaking, collaboration, or a good conversation about research computing, HPC, and operational AI." />
             <Reveal>
               {site.email && (
                 <a href={`mailto:${site.email}`} className="text-lg text-white hover:text-violet">

@@ -1,6 +1,6 @@
 /**
  * Everything the site says about you lives here.
- * Items marked TODO are placeholders waiting on real details.
+ * Edit the text here and the site updates on the next deploy.
  */
 
 export type Experience = {
@@ -28,50 +28,97 @@ export type Project = {
 };
 
 export const profile = {
-  name: "Your Name", // TODO: your name as it should appear
-  title: "Technology Executive", // TODO: your current title
+  name: "J. Franklin",
+  title: "Research Computing & AI Executive",
+  role: "Director, Research Services Office · NIST",
   tagline:
-    "I lead teams that build the platforms people depend on: from cloud infrastructure for a college of engineering to quantum computing at national-lab scale.",
-  location: "Colorado", // TODO: confirm
-  availability: "Open to board, advisory, and leadership conversations", // TODO: confirm or remove
+    "I lead the computing, data, and AI infrastructure behind world-class science: from high-performance computing at NIST to a hybrid quantum–supercomputing system built with RIKEN.",
 
   about: [
-    "I work where ambitious technology meets institutions that have to get it right. My teams have stood up cloud platforms under crisis timelines, built digital libraries used by educators nationwide, and helped bring a quantum computer online beside one of the world's fastest supercomputers.",
-    "I care about the parts of leadership that don't show up on a slide: hiring well, making the call when the data is incomplete, and building organizations that keep shipping after I've moved on.",
-  ], // TODO: rewrite in your own voice once the resume is in
+    "I'm the Director of the Research Services Office at the National Institute of Standards and Technology (NIST), where I oversee high-performance computing and laboratory automation, the Research Data and Computing Office, and Infrastructure Services, and lead the AI Enablement team that brings operational AI to the institute.",
+    "Over 20+ years I've built technology organizations for scientific research and engineering institutions. At Quantinuum I was Global Head of IT and designed the architecture and infrastructure behind the world's first hybrid quantum supercomputer, a $50M program integrated with Japan's Fugaku. At CU Boulder's College of Engineering and Applied Science I ran IT for 11,000+ users and oversaw TeachEngineering.org, which reaches more than 4 million people a year.",
+    "The through-line is the same: build resilient, secure platforms that let researchers focus on discovery, and build teams that keep delivering long after the launch.",
+  ],
 
   stats: [
-    { value: "40+", label: "engineering apps delivered from the cloud" },
-    { value: "3", label: "flagship platforms led" },
-    { value: "K–12", label: "to quantum: the range of the work" },
+    { value: "20+", label: "years leading technology for science and engineering" },
+    { value: "$50M", label: "hybrid quantum–supercomputing program delivered" },
+    { value: "4M+", label: "annual users on TeachEngineering.org" },
   ],
 
   experience: [
     {
-      role: "TODO: Most recent title",
-      org: "TODO: Organization",
-      start: "20XX",
+      role: "Director, Research Services Office",
+      org: "National Institute of Standards and Technology (NIST)",
+      start: "May 2026",
       end: "Present",
-      summary: "Placeholder until the resume arrives.",
-      highlights: ["Outcome or responsibility", "Outcome or responsibility"],
+      summary:
+        "Lead the research services that power NIST's scientific mission, spanning computing, data, infrastructure, and the institute's adoption of operational AI.",
+      highlights: [
+        "Oversee the High-Performance Computing and Laboratory Automation team",
+        "Oversee the Research Data and Computing Office",
+        "Oversee Infrastructure Services",
+        "Head the AI Enablement team, leading operational AI across the institute",
+      ],
     },
     {
-      role: "TODO: Previous title",
-      org: "TODO: Organization",
-      start: "20XX",
-      end: "20XX",
-      summary: "Placeholder until the resume arrives.",
-      highlights: ["Outcome or responsibility"],
+      role: "Global Head of Information Technology",
+      org: "Quantinuum",
+      start: "Mar 2023",
+      end: "Aug 2025",
+      summary:
+        "Led global IT strategy and operations across the US, EMEA, and APAC for a leading quantum computing company.",
+      highlights: [
+        "Designed the architecture and infrastructure for, and directed the $50M delivery of, the world's first hybrid quantum supercomputer, integrated with RIKEN's Fugaku",
+        "Led a $22M global IT program with engineers, architects, and analysts across three regions",
+        "Redesigned global hybrid cloud, SD-WAN, and edge infrastructure to segregate and secure production, development, and sensitive research environments",
+        "Founded the IT PMO and grew the team from 11 to 30 in 14 months while cutting OPEX 15%",
+        "Delivered $3M+ in annual savings through enterprise contract renegotiation and vendor consolidation",
+        "Directed the compliance roadmap for PII, CUI, PTI, and CIP data against CIS, ISO, and GDPR",
+      ],
     },
     {
-      role: "TODO: Earlier title",
-      org: "University of Colorado Boulder",
-      start: "20XX",
-      end: "20XX",
-      summary: "Placeholder until the resume arrives.",
-      highlights: ["Outcome or responsibility"],
+      role: "Director, Information Technology",
+      org: "University of Colorado Boulder · College of Engineering and Applied Science",
+      start: "2019",
+      end: "Mar 2023",
+      summary:
+        "Directed IT strategy, budget, and operations for 11,000+ students, faculty, staff, and researchers.",
+      highlights: [
+        "Oversaw the $3.8M NSF-funded TeachEngineering.org, serving 4M+ users a year",
+        "Led the college's cloud computing platform, launched in fall 2020 as a COVID-19 response",
+        "Engineered award-winning Azure scaling algorithms that saved $300K",
+        "Received the College of Engineering Outstanding Staff Award (2020–2021)",
+      ],
+    },
+    {
+      role: "Chief Technologist",
+      org: "University of Colorado Boulder · College of Engineering and Applied Science",
+      start: "2016",
+      end: "2019",
+      summary: "Set the college's technical architecture and data strategy.",
+      highlights: [
+        "Ran a hybrid-cloud strategy (Azure and Nutanix) with rigorous RTO/RPO standards that delivered seven years of zero downtime",
+        "Led data management and ETL to enable SQL and Power BI analytics",
+      ],
+    },
+    {
+      role: "Earlier career",
+      org: "Systems, networks, and IT management",
+      start: "2003",
+      end: "2016",
+      summary: "Built the foundation in hands-on infrastructure and operations.",
+      highlights: [
+        "Manager, Information Technology, University of Colorado Boulder (2012–2016)",
+        "Senior Systems and Network Administrator, Community Alternatives (2010–2012)",
+        "Systems and Network Administrator, United BioSource Corporation (2008–2010)",
+        "Consultant and Technical Advisor, C&M Crating (2005–2008)",
+        "Lead Service Desk Administrator, U.S. Army (2003)",
+      ],
     },
   ] satisfies Experience[],
+
+  education: "B.S., Computer Science (Software Engineering) and English, Radford University",
 
   projects: [
     {
@@ -80,7 +127,7 @@ export const profile = {
       org: "University of Colorado Boulder, College of Engineering and Applied Science",
       year: "2020",
       category: "Cloud & Infrastructure",
-      role: "Led the platform",
+      role: "Director of IT · Led platform",
       summary:
         "A rapid COVID-19 response that put more than 40 engineering software applications in the cloud, free to students, faculty, and staff from anywhere with an internet connection.",
       impact: [
@@ -117,15 +164,15 @@ export const profile = {
       slug: "project-reimei",
       title: "Project Reimei",
       org: "Quantinuum · RIKEN",
-      year: "2024",
+      year: "2023–2025",
       category: "Quantum & HPC",
-      role: "Leadership role", // TODO: confirm your exact role
+      role: "Global Head of IT · Architect",
       summary:
-        "Bringing a Quantinuum trapped-ion quantum computer online at RIKEN in Japan, integrated with the Fugaku supercomputer for hybrid quantum and high-performance computing research.",
+        "The world's first hybrid quantum supercomputer: a $50M program that brought a Quantinuum trapped-ion quantum computer online at RIKEN in Japan, integrated with the Fugaku supercomputer.",
       impact: [
-        "Quantum computer installed on site at RIKEN",
-        "Integrated with Fugaku for hybrid quantum–HPC workflows",
-        "Cross-border program spanning hardware, software, and research partners",
+        "$50M mission-critical program delivered",
+        "Quantum computer integrated with Fugaku for hybrid quantum–HPC workflows",
+        "Went into operation at RIKEN's Wako campus in February 2025",
       ],
       story: [
         {
@@ -137,26 +184,30 @@ export const profile = {
         {
           heading: "My part",
           body: [
-            "TODO: Describe your specific role, the teams you led, and the decisions that mattered.",
+            "As Quantinuum's Global Head of IT, I designed the architecture and infrastructure that supported the project and directed its delivery: the technical design and roadmap for the high-performance computing and research environments that connect the quantum system to Fugaku.",
+            "That meant keeping executive leadership, international partners, and research scientists working from one roadmap, and retiring technical risk early so the infrastructure matched what the science actually demanded.",
           ],
         },
       ],
-      tags: ["Quantum computing", "HPC", "International program"],
-      links: [],
+      tags: ["Quantum computing", "HPC", "Infrastructure architecture", "International program"],
+      links: [
+        { label: "RIKEN announcement", href: "https://www.riken.jp/en/news_pubs/news/2025/20250212_1/index.html" },
+        { label: "Live Science coverage", href: "https://www.livescience.com/technology/computing/worlds-1st-hybrid-quantum-supercomputer-goes-online-in-japan" },
+      ],
     },
     {
       slug: "teachengineering",
       title: "TeachEngineering.org",
       org: "University of Colorado Boulder",
-      year: "Through 2024",
+      year: "2019–2023",
       category: "Digital Platforms",
-      role: "Led development",
+      role: "Director of IT · Oversaw platform",
       summary:
-        "A free digital library of standards-aligned K–12 engineering curriculum, used by teachers nationwide. Development was led from CU Boulder until stewardship moved to NCWIT in February 2024.",
+        "A $3.8M NSF-funded digital library of free, standards-aligned K–12 engineering curriculum, reaching more than 4 million users a year.",
       impact: [
-        "Free, standards-aligned engineering curriculum for K–12 teachers",
-        "Led development of the platform at CU Boulder",
-        "Prepared the platform for its transition to NCWIT in 2024",
+        "4M+ annual users",
+        "$3.8M in NSF funding",
+        "Cloud-native platform with analytics for data-driven decisions",
       ],
       story: [
         {
@@ -168,7 +219,7 @@ export const profile = {
         {
           heading: "My part",
           body: [
-            "I led development of the platform at CU Boulder. In February 2024 TeachEngineering moved to the National Center for Women & Information Technology (NCWIT). TODO: add scale, team size, and what changed under your leadership.",
+            "As Director of IT for the college, I oversaw the platform and moved it onto cloud-native infrastructure, with analytics that informed how the library grew. TeachEngineering later moved to the National Center for Women & Information Technology (NCWIT) in February 2024.",
           ],
         },
       ],
@@ -180,15 +231,15 @@ export const profile = {
   skills: [
     {
       group: "Leadership",
-      items: ["Executive strategy", "Org design & hiring", "Program delivery", "Partnerships", "Budget ownership"],
+      items: ["Executive strategy", "Global team building", "PMO founding", "Budget ownership", "Contract negotiation", "Stakeholder alignment"],
     },
     {
       group: "Technology",
-      items: ["Cloud platforms", "Virtual desktop infrastructure", "HPC", "Quantum computing programs", "Web platforms"],
+      items: ["High-performance computing", "Operational AI", "Laboratory automation", "Hybrid & cloud (Azure, Nutanix)", "SD-WAN & edge", "Identity & access management", "Data & analytics"],
     },
     {
-      group: "Domains",
-      items: ["Higher education", "Research computing", "EdTech", "Public-private research partnerships"],
+      group: "Governance",
+      items: ["CUI & PII protection", "CIS & ISO", "GDPR", "FERPA", "PCI DSS", "ITIL v4"],
     },
   ],
 };

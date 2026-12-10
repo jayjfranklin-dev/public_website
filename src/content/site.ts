@@ -12,7 +12,7 @@ export const site = {
   substackUrl: "",
 
   /** LinkedIn profile, e.g. "https://www.linkedin.com/in/yourname". */
-  linkedinUrl: "",
+  linkedinUrl: "https://www.linkedin.com/in/jayfranklin/",
 
   /**
    * LinkedIn posts to feature on the Personal page. On LinkedIn, open a post,
@@ -29,6 +29,9 @@ export const site = {
   /** Shown as the contact address under the form. Leave empty to hide. */
   email: "",
 
-  /** Path of the resume PDF inside /public. */
-  resumePath: "/resume.pdf",
+  /** Path of the resume PDF inside /public, e.g. "/resume.pdf". Leave empty to hide the resume buttons. */
+  resumePath: "",
+
+  /** Shown in the footer. Federal employees typically state that views are their own. */
+  disclaimer: "Views expressed here are my own and do not represent NIST or the U.S. government.",
 };

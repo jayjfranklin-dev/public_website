@@ -42,7 +42,7 @@ export function Hero() {
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyan opacity-60" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-cyan" />
           </span>
-          {profile.availability}
+          {profile.role}
         </motion.div>
 
         <motion.h1 variants={item} className="mt-8 max-w-4xl text-5xl font-semibold leading-[1.05] tracking-tight text-white sm:text-7xl">
@@ -61,9 +61,11 @@ export function Hero() {
           >
             See the work
           </Link>
-          <a href={site.resumePath} className="rounded-full border border-line px-6 py-3 text-sm font-medium text-white transition hover:bg-white/5">
-            Download resume
-          </a>
+          {site.resumePath && (
+            <a href={site.resumePath} className="rounded-full border border-line px-6 py-3 text-sm font-medium text-white transition hover:bg-white/5">
+              Download resume
+            </a>
+          )}
           <SocialLinks className="ml-1" />
         </motion.div>
 

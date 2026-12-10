@@ -11,7 +11,7 @@ Built with Next.js 15 (App Router), React 19, Tailwind CSS 4 and Framer Motion. 
 | Name, bio, experience, projects, skills | `src/content/profile.ts` |
 | Substack, LinkedIn, GitHub, email, site URL | `src/content/site.ts` |
 | Short posts written on this site | `content/posts/*.md` |
-| Resume PDF | `public/resume.pdf` (add this file) |
+| Resume PDF | `public/resume.pdf`, then set `resumePath` in `site.ts` |
 
 Anything marked `TODO` in `profile.ts` is a placeholder.
 
