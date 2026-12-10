@@ -73,6 +73,23 @@ export default async function Home() {
         </div>
       </section>
 
+      <section id="conferences" className="mx-auto max-w-6xl px-6 py-24">
+        <SectionHeading eyebrow="Conferences" title="In the room" intro="Industry gatherings where I compare notes with peers on where infrastructure, cloud, and AI are heading." />
+        <div className="grid gap-6 md:grid-cols-3">
+          {profile.conferences.map((c, i) => (
+            <Reveal key={c.name} delay={i * 0.08} className="card flex h-full flex-col p-7">
+              <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.2em]">
+                <span className="text-cyan">{c.date}</span>
+                <span className="text-zinc-500">{c.location}</span>
+              </div>
+              <h3 className="mt-5 text-xl font-semibold text-white">{c.name}</h3>
+              <p className="mt-1 text-sm text-violet">{c.host}</p>
+              <p className="mt-4 text-[15px] leading-relaxed text-zinc-400">{c.focus}</p>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
       <section id="writing" className="mx-auto max-w-6xl px-6 py-24">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <SectionHeading eyebrow="Writing" title="Recent thinking" />

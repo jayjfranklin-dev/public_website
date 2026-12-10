@@ -228,6 +228,13 @@ export const profile = {
     },
   ] satisfies Project[],
 
+  /** Industry conferences attended, newest first. */
+  conferences: [
+    { name: "AWS re:Invent", host: "Amazon Web Services", date: "2026", location: "Las Vegas, NV", focus: "Cloud, HPC, and AI infrastructure" },
+    { name: "Knowledge 2025", host: "ServiceNow", date: "May 2025", location: "Las Vegas, NV", focus: "Enterprise service management and AI workflows" },
+    { name: "Gartner IT Symposium/Xpo", host: "Gartner", date: "Oct 2023", location: "Orlando, FL", focus: "CIO strategy and IT leadership" },
+  ],
+
   skills: [
     {
       group: "Leadership",
