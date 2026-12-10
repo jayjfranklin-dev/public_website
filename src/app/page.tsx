@@ -61,6 +61,13 @@ export default async function Home() {
           title="Selected work"
           intro="A few of the platforms and programs I'm proudest of. Each one has a short case study."
         />
+        <Reveal className="-mt-4 mb-12 flex max-w-3xl gap-4 rounded-2xl border border-line bg-white/[0.02] p-6">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} className="mt-0.5 h-5 w-5 shrink-0 text-violet" aria-hidden>
+            <rect x="4" y="11" width="16" height="10" rx="2" />
+            <path d="M8 11V7a4 4 0 0 1 8 0v4" strokeLinecap="round" />
+          </svg>
+          <p className="text-[15px] leading-relaxed text-zinc-400">{profile.workNote}</p>
+        </Reveal>
         <ProjectGrid />
       </section>
 

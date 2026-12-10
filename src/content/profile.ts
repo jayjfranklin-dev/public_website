@@ -61,6 +61,10 @@ export const profile = {
     },
   ],
 
+  /** Shown at the top of Selected work. */
+  workNote:
+    "Most of what I build is behind the scenes. It's internal infrastructure, security architecture, and research platforms, covered by federal rules, confidentiality agreements, or proprietary IP that limit what can be shared publicly. The case studies here are the few I can talk about openly. They show how I work, not the full scope of it, and I'm glad to go deeper in conversation where I can.",
+
   stats: [
     { value: "20+", label: "years building technology for science and engineering" },
     { value: "$50M", label: "hybrid quantum–supercomputing program delivered" },
