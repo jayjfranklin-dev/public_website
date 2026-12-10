@@ -17,7 +17,7 @@ export type Project = {
   title: string;
   org: string;
   year: string;
-  category: "Cloud & Infrastructure" | "Quantum & HPC" | "Digital Platforms";
+  category: "AI & HPC" | "Cloud & Infrastructure" | "Quantum & HPC" | "Digital Platforms";
   role: string;
   summary: string;
   impact: string[];
@@ -28,52 +28,64 @@ export type Project = {
 };
 
 export const profile = {
-  name: "J. Franklin",
-  title: "Research Computing & AI Executive",
-  role: "Director / Division Chief, Research Services Office · NIST",
+  name: "Jay Franklin",
+  title: "AI, HPC & Infrastructure Leader",
+  role: "Director / Division Chief · AI, Data, HPC & Infrastructure · NIST",
   tagline:
-    "I lead the computing, data, and AI infrastructure behind world-class science: from high-performance computing at NIST to a hybrid quantum–supercomputing system built with RIKEN.",
+    "I build AI, high-performance computing, and infrastructure capability for science-driven organizations. Hands-on infrastructure, not strategy decks.",
+  now: "Now: leading AI, data, HPC, lab automation, and infrastructure services for NIST's research labs.",
 
   about: [
-    "I'm the Director and Division Chief of the Research Services Office in the Office of Information Systems Management at the National Institute of Standards and Technology (NIST). It's the institute's focal point for research IT. I oversee high-performance computing and laboratory automation, the Research Data and Computing Office, and Infrastructure Services, and lead the AI Enablement team that brings operational AI to the institute.",
-    "Over 20+ years I've built technology organizations for scientific research and engineering institutions. At Quantinuum I was Global Head of IT and designed the architecture and infrastructure behind the world's first hybrid quantum supercomputer, a $50M program integrated with Japan's Fugaku. At CU Boulder's College of Engineering and Applied Science I ran IT for 11,000+ users and oversaw TeachEngineering.org, which reaches more than 4 million people a year.",
-    "I'm a systems thinker. I look for strategies that line up today's work with tomorrow's goals, and I'm not satisfied by the status quo: real innovation usually gets stalled by what's comfortable. For more than a decade my focus has been impact, replacing operational stasis with ecosystems that are flexible, scalable, and aligned to the mission.",
+    "I build the AI and computing foundations that science runs on. Today I'm Director and Division Chief for AI, Data, HPC, Lab Automation & Infrastructure at NIST, within the Research Services Office of the Office of Information Systems Management, where my division serves the institute's research labs.",
+    "Before NIST I was Global Head of IT at Quantinuum, where I delivered the IT architecture for the world's first hybrid quantum supercomputer, integrated with Japan's Fugaku, and designed a dedicated AI HPC environment. Before that I spent eleven years building CU Boulder's engineering IT from the ground up.",
+    "I do my best work on hard problems, with room to be creative and a capable team around me. I make decisions, build the thing, and hold it to a high bar for security and governance.",
   ],
 
-  /** How J leads. Shown as cards under About. */
+  /** How Jay works. Shown as cards under About. */
   principles: [
     {
-      title: "Systems thinking",
-      body: "Every decision sits inside a larger system. I design for where the organization needs to be in three years, not just next quarter.",
+      title: "Build, don't just plan",
+      body: "AI strategy is only as good as the platform underneath it. I've designed and run that platform at NIST, Quantinuum, and CU Boulder.",
     },
     {
-      title: "IT ahead of the mission",
-      body: "Lasting partnerships with researchers, executives, and operations let me put technology in place before the need arrives.",
+      title: "Autonomy and strong teams",
+      body: "I hire capable people, give them real ownership, and stay out of the way. I grew one team from 11 to 30 in 14 months on that model.",
     },
     {
-      title: "Lead with empathy",
-      body: "Teams do their best work when they're mentored, trusted, and heard. I've grown teams from four to thirty on that principle.",
+      title: "Hard problems first",
+      body: "Wiring a quantum computer into a national supercomputer or keeping a college online through a pandemic is where I'm most useful.",
     },
     {
-      title: "Impact over inertia",
-      body: "I find energy in change. Doing more with limited resources is where the most creative engineering happens.",
+      title: "Responsible by design",
+      body: "Security, compliance, and AI governance are built in from day one. I've owned CIS, ISO, GDPR, and NIST frameworks for sensitive data.",
     },
   ],
 
   stats: [
-    { value: "20+", label: "years leading technology for science and engineering" },
+    { value: "20+", label: "years building technology for science and engineering" },
     { value: "$50M", label: "hybrid quantum–supercomputing program delivered" },
-    { value: "4M+", label: "annual users on TeachEngineering.org" },
+    { value: "11→30", label: "team scaled in 14 months at Quantinuum" },
   ],
+
+  /** "What I'm looking for" section. Set show to false to hide it. */
+  openTo: {
+    show: true,
+    intro: "I'm open to conversations about:",
+    items: [
+      "AI leadership roles: Head, Director, or VP of AI, AI platforms, or AI transformation",
+      "Technology leadership at AI-native companies",
+    ],
+    note: "Based in Colorado, working remotely.",
+  },
 
   experience: [
     {
-      role: "Director / Division Chief, Research Services Office",
-      org: "National Institute of Standards and Technology (NIST) · Office of Information Systems Management",
+      role: "Director / Division Chief, AI, Data, HPC, Lab Automation & Infrastructure",
+      org: "National Institute of Standards and Technology (NIST) · Research Services Office, OISM",
       start: "May 2026",
       end: "Present",
       summary:
-        "Lead the Research Services Office in NIST's Office of Information Systems Management (OISM), the institute's focal point for IT that advances research, and oversee the infrastructure that runs NIST's computing on both of its campuses.",
+        "Lead the division that provides AI, data, high-performance computing, lab automation, and infrastructure services to NIST's research labs, within the Research Services Office of NIST's Office of Information Systems Management (OISM).",
       highlights: [
         "Lead NIST's research IT programs: laboratory automation, scientific data transport and management, high-performance computing, scientific software, and research data dissemination",
         "Oversee the High-Performance Computing and Laboratory Automation team",
@@ -162,44 +174,42 @@ export const profile = {
 
   projects: [
     {
-      slug: "ceas-cloud-platform",
-      title: "CEAS Cloud Computing Platform",
-      org: "University of Colorado Boulder, College of Engineering and Applied Science",
-      year: "2020",
-      category: "Cloud & Infrastructure",
-      role: "Director of IT · Designed & deployed",
+      slug: "nist-ai-hpc",
+      title: "AI, Data & HPC for NIST's Labs",
+      org: "National Institute of Standards and Technology",
+      year: "2026–",
+      category: "AI & HPC",
+      role: "Director / Division Chief",
       summary:
-        "An award-winning Azure Virtual Desktop platform, built as a rapid COVID-19 response, that put more than 40 engineering applications in the cloud for students, faculty, and staff anywhere in the world.",
+        "Leading the division that gives NIST's research labs the AI, data, high-performance computing, lab automation, and infrastructure they need to do measurement science.",
       impact: [
-        "CU System-Wide Innovation & Efficiency Award (2020–2021)",
-        "40+ licensed engineering applications, used across four continents",
-        "$300K saved on initial investment through proprietary scaling algorithms",
+        "AI enablement: bringing operational AI to the institute",
+        "HPC, scientific data, and lab automation programs for researchers",
+        "Cloud, storage, and computing facilities on both NIST campuses",
       ],
       story: [
         {
-          heading: "The problem",
+          heading: "The mission",
           body: [
-            "Engineering coursework runs on heavyweight, licensed software that traditionally lived on lab machines. When the pandemic pushed instruction remote, students lost access to the tools their classes required.",
+            "NIST's labs do measurement science that industry and government depend on. That work needs serious computing: HPC for simulation and analysis, pipelines that move and manage scientific data, automation in the lab, and increasingly, AI.",
           ],
         },
         {
-          heading: "What we built",
+          heading: "What the division provides",
           body: [
-            "I designed and deployed a cloud computing environment on Azure Virtual Desktop that delivers the college's engineering software catalog to any internet-connected device, at no cost to students, faculty, or staff. It launched for the fall 2020 semester.",
-            "To keep it affordable, my team developed proprietary scaling algorithms that grow and shrink capacity with demand, saving $300K on the initial investment.",
+            "Publicly, NIST describes this work as research IT programs spanning laboratory automation, scientific data transport and management, high-performance computing, scientific software, and research data dissemination, alongside the cloud, server, storage, backup, and disaster recovery infrastructure that underpins it.",
+            "I also head the AI Enablement team, which focuses on putting AI to work across the institute.",
           ],
         },
         {
-          heading: "Why it mattered",
+          heading: "A note",
           body: [
-            "The platform kept instruction moving through the disruption and outlasted it: remote access to specialized software became a standing part of how the college supports its community, with users on four continents. It earned a University of Colorado system-wide Innovation & Efficiency Award.",
+            "This page describes the work at a public level only. Views here are my own and don't imply endorsement by NIST or the U.S. government.",
           ],
         },
       ],
-      tags: ["Azure Virtual Desktop", "Cloud", "Higher ed", "Crisis response"],
-      links: [
-        { label: "CU Boulder announcement", href: "https://www.colorado.edu/engineering/node/4593" },
-      ],
+      tags: ["AI enablement", "HPC", "Research data", "Lab automation", "Infrastructure"],
+      links: [{ label: "OISM division functions", href: "https://www.nist.gov/oism/division-functions" }],
     },
     {
       slug: "project-reimei",
@@ -235,6 +245,85 @@ export const profile = {
       links: [
         { label: "RIKEN announcement", href: "https://www.riken.jp/en/news_pubs/news/2025/20250212_1/index.html" },
         { label: "Live Science coverage", href: "https://www.livescience.com/technology/computing/worlds-1st-hybrid-quantum-supercomputer-goes-online-in-japan" },
+      ],
+    },
+    {
+      slug: "quantinuum-ai-hpc",
+      title: "AI HPC & a Global IT Scale-Up",
+      org: "Quantinuum",
+      year: "2023–2025",
+      category: "AI & HPC",
+      role: "Global Head of IT",
+      summary:
+        "Designing a dedicated AI HPC environment and rebuilding a global IT organization around it: from 11 people to 30 in 14 months, across the US, Europe, and Asia-Pacific.",
+      impact: [
+        "Dedicated AI HPC environment designed and planned",
+        "Team grown from 11 to 30 in 14 months; IT PMO founded",
+        "IT operating expense down 15%; $3M+ a year saved on vendors",
+      ],
+      story: [
+        {
+          heading: "The challenge",
+          body: [
+            "Quantinuum's physicists and engineers needed computing that kept pace with frontier research, inside a security posture fit for sensitive and controlled data (PII, CUI, PTI, and CIP). The IT organization had to grow fast without losing control.",
+          ],
+        },
+        {
+          heading: "What I built",
+          body: [
+            "I designed and planned a dedicated AI HPC environment and integrated AI-driven tools into IT operations. Around it, I redesigned global hybrid cloud, SD-WAN, and edge infrastructure to separate and secure production, development, and research environments.",
+            "I scaled the team from 11 to 30 in 14 months, founded the IT program management office, and moved service delivery onto ITIL practices with ServiceNow.",
+          ],
+        },
+        {
+          heading: "Results",
+          body: [
+            "IT operating expense fell 15%, renegotiated enterprise contracts saved more than $3M a year, and compliance with CIS, ISO, GDPR, and NIST frameworks was owned end to end.",
+          ],
+        },
+      ],
+      tags: ["AI HPC", "Team building", "Hybrid cloud", "Security & compliance"],
+      links: [],
+    },
+    {
+      slug: "ceas-cloud-platform",
+      title: "CEAS Cloud Computing Platform",
+      org: "University of Colorado Boulder, College of Engineering and Applied Science",
+      year: "2020",
+      category: "Cloud & Infrastructure",
+      role: "Director of IT · Designed & deployed",
+      summary:
+        "An award-winning Azure Virtual Desktop platform, built as a rapid COVID-19 response, that put more than 40 engineering applications in the cloud for students, faculty, and staff anywhere in the world.",
+      impact: [
+        "CU System-Wide Innovation & Efficiency Award (2020–2021)",
+        "40+ licensed engineering applications, used across four continents",
+        "$300K saved on initial investment through proprietary scaling algorithms",
+        "Built on infrastructure with seven years of zero unscheduled downtime",
+      ],
+      story: [
+        {
+          heading: "The problem",
+          body: [
+            "Engineering coursework runs on heavyweight, licensed software that traditionally lived on lab machines. When the pandemic pushed instruction remote, students lost access to the tools their classes required.",
+          ],
+        },
+        {
+          heading: "What we built",
+          body: [
+            "I designed and deployed a cloud computing environment on Azure Virtual Desktop that delivers the college's engineering software catalog to any internet-connected device, at no cost to students, faculty, or staff. It launched for the fall 2020 semester.",
+            "To keep it affordable, my team developed proprietary scaling algorithms that grow and shrink capacity with demand, saving $300K on the initial investment.",
+          ],
+        },
+        {
+          heading: "Why it mattered",
+          body: [
+            "The platform kept instruction moving through the disruption and outlasted it: remote access to specialized software became a standing part of how the college supports its community, with users on four continents. It earned a University of Colorado system-wide Innovation & Efficiency Award.",
+          ],
+        },
+      ],
+      tags: ["Azure Virtual Desktop", "Cloud", "Higher ed", "Crisis response"],
+      links: [
+        { label: "CU Boulder announcement", href: "https://www.colorado.edu/engineering/node/4593" },
       ],
     },
     {
@@ -279,12 +368,16 @@ export const profile = {
 
   skills: [
     {
-      group: "Leadership",
-      items: ["Executive strategy", "Global team building", "Mentorship", "PMO founding", "Budget ownership", "Contract negotiation", "Stakeholder alignment"],
+      group: "AI leadership",
+      items: ["AI platforms & infrastructure", "AI enablement & transformation", "Responsible AI governance", "AI HPC environments", "Operational AI"],
     },
     {
-      group: "Technology",
-      items: ["High-performance computing", "Operational AI", "Laboratory automation", "Hybrid & cloud (Azure, Nutanix)", "SD-WAN & edge", "Identity & access management", "Data & analytics"],
+      group: "Infrastructure",
+      items: ["High-performance computing", "Laboratory automation", "Research data", "Hybrid & cloud (Azure, Nutanix)", "SD-WAN & edge", "Identity & access management"],
+    },
+    {
+      group: "Leadership",
+      items: ["Team building", "Mentorship", "PMO founding", "Budget ownership", "Contract negotiation"],
     },
     {
       group: "Governance",

@@ -60,6 +60,11 @@ export function Hero() {
           {profile.tagline}
         </motion.p>
 
+        <motion.p variants={item} className="mt-5 flex items-start gap-2 text-sm text-cyan">
+          <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan" />
+          {profile.now}
+        </motion.p>
+
         <motion.div variants={item} className="mt-10 flex flex-wrap items-center gap-4">
           <Link
             href="/#work"
