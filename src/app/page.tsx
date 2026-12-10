@@ -22,7 +22,7 @@ export default async function Home() {
 
       <section id="about" className="mx-auto max-w-6xl px-6 py-24">
         <div className="grid gap-12 lg:grid-cols-[1fr_1.4fr]">
-          <SectionHeading eyebrow="About" title="Infrastructure for discovery." />
+          <SectionHeading eyebrow="About" title="AI that starts at the infrastructure." />
           <Reveal className="space-y-6 text-lg leading-relaxed text-zinc-300">
             {profile.about.map((p) => (
               <p key={p.slice(0, 24)}>{p}</p>
@@ -57,8 +57,8 @@ export default async function Home() {
 
       <section id="work" className="mx-auto max-w-6xl px-6 py-24">
         <SectionHeading
-          eyebrow="Selected work"
-          title="Programs I've led"
+          eyebrow="Case studies"
+          title="Selected work"
           intro="A few of the platforms and programs I'm proudest of. Each one has a short case study."
         />
         <ProjectGrid />
@@ -66,7 +66,7 @@ export default async function Home() {
 
       <section id="skills" className="mx-auto max-w-6xl px-6 py-24">
         <SectionHeading eyebrow="Capabilities" title="What I bring" />
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {profile.skills.map((g, i) => (
             <Reveal key={g.group} delay={i * 0.08} className="card p-7">
               <h3 className="font-mono text-xs uppercase tracking-[0.2em] text-cyan">{g.group}</h3>
@@ -109,10 +109,32 @@ export default async function Home() {
         <WritingList items={writing} />
       </section>
 
+      {profile.openTo.show && (
+        <section id="looking" className="mx-auto max-w-6xl px-6 py-24">
+          <Reveal className="card relative overflow-hidden p-10 sm:p-14">
+            <div aria-hidden className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-violet/25 blur-[100px]" />
+            <p className="font-mono text-xs uppercase tracking-[0.25em] text-cyan">What I&apos;m looking for</p>
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-4xl">{profile.openTo.intro}</h2>
+            <ul className="mt-8 space-y-4">
+              {profile.openTo.items.map((it) => (
+                <li key={it} className="flex gap-4 text-lg text-zinc-300">
+                  <span className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-gradient-to-r from-violet to-cyan" />
+                  {it}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-8 text-sm text-zinc-500">{profile.openTo.note}</p>
+            <a href="#contact" className="mt-8 inline-block rounded-full bg-gradient-to-r from-violet to-cyan px-6 py-3 text-sm font-semibold text-ink transition hover:brightness-110">
+              Start a conversation
+            </a>
+          </Reveal>
+        </section>
+      )}
+
       <section id="contact" className="mx-auto max-w-6xl px-6 py-24">
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
-            <SectionHeading eyebrow="Contact" title="Let's talk." intro="For speaking, collaboration, or a good conversation about research computing, HPC, and operational AI." />
+            <SectionHeading eyebrow="Contact" title="Let's talk." intro="For AI leadership roles, speaking, or a good conversation about AI platforms, HPC, and research infrastructure." />
             <Reveal>
               {site.email && (
                 <a href={`mailto:${site.email}`} className="text-lg text-white hover:text-violet">
