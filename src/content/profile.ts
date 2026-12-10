@@ -246,7 +246,7 @@ export const profile = {
     },
     {
       group: "Governance",
-      items: ["CUI & PII protection", "CIS & ISO", "GDPR", "FERPA", "PCI DSS", "ITIL v4"],
+      items: ["CUI & PII protection", "PTI", "CIP", "CIS & ISO", "GDPR", "FERPA", "PCI DSS", "ITIL v4"],
     },
   ],
 };
