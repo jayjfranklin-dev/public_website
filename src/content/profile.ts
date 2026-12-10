@@ -30,7 +30,7 @@ export type Project = {
 export const profile = {
   name: "J. Franklin",
   title: "Research Computing & AI Executive",
-  role: "Director & Division Chief, Research Services Office · NIST",
+  role: "Director / Division Chief, Research Services Office · NIST",
   tagline:
     "I lead the computing, data, and AI infrastructure behind world-class science: from high-performance computing at NIST to a hybrid quantum–supercomputing system built with RIKEN.",
 
@@ -68,7 +68,7 @@ export const profile = {
 
   experience: [
     {
-      role: "Director & Division Chief, Research Services Office",
+      role: "Director / Division Chief, Research Services Office",
       org: "National Institute of Standards and Technology (NIST)",
       start: "May 2026",
       end: "Present",
