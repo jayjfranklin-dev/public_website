@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { profile } from "@/content/profile";
@@ -37,6 +38,11 @@ export function Hero() {
         animate="show"
         className="relative mx-auto max-w-6xl px-6"
       >
+        <div className="grid items-center gap-12 lg:grid-cols-[1fr_18rem]">
+        <div>
+        <motion.div variants={item} className="mb-8 lg:hidden">
+          <Portrait size="small" />
+        </motion.div>
         <motion.div variants={item} className="inline-flex items-center gap-2 rounded-full border border-line bg-white/5 px-4 py-1.5 text-xs text-zinc-300">
           <span className="relative flex h-2 w-2">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyan opacity-60" />
@@ -69,6 +75,12 @@ export function Hero() {
           <SocialLinks className="ml-1" />
         </motion.div>
 
+        </div>
+        <motion.div variants={item} className="hidden lg:block">
+          <Portrait size="large" />
+        </motion.div>
+        </div>
+
         <motion.dl variants={item} className="mt-20 grid max-w-3xl grid-cols-1 gap-8 border-t border-line pt-10 sm:grid-cols-3">
           {profile.stats.map((s) => (
             <div key={s.label}>
@@ -80,5 +92,28 @@ export function Hero() {
         </motion.dl>
       </motion.div>
     </section>
+  );
+}
+
+/** Headshot with a violet-to-cyan gradient frame and soft glow. */
+function Portrait({ size }: { size: "small" | "large" }) {
+  const large = size === "large";
+  return (
+    <div className={`relative ${large ? "h-72 w-72" : "h-24 w-24"}`}>
+      <div
+        aria-hidden
+        className={`absolute inset-0 bg-gradient-to-br from-violet to-cyan opacity-60 blur-2xl ${large ? "rounded-[2.5rem]" : "rounded-full"}`}
+      />
+      <div className={`relative h-full w-full bg-gradient-to-br from-violet to-cyan p-[2px] ${large ? "rounded-[2.5rem]" : "rounded-full"}`}>
+        <Image
+          src="/portrait.jpg"
+          alt={profile.name}
+          width={400}
+          height={400}
+          priority
+          className={`h-full w-full object-cover ${large ? "rounded-[calc(2.5rem-2px)]" : "rounded-full"}`}
+        />
+      </div>
+    </div>
   );
 }
