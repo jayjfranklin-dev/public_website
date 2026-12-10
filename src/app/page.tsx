@@ -29,6 +29,15 @@ export default async function Home() {
             ))}
           </Reveal>
         </div>
+        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {profile.principles.map((pr, i) => (
+            <Reveal key={pr.title} delay={i * 0.06} className="card p-6">
+              <span className="font-mono text-xs text-cyan">0{i + 1}</span>
+              <h3 className="mt-3 font-semibold text-white">{pr.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-zinc-400">{pr.body}</p>
+            </Reveal>
+          ))}
+        </div>
       </section>
 
       <section id="experience" className="mx-auto max-w-6xl px-6 py-24">
@@ -57,7 +66,7 @@ export default async function Home() {
 
       <section id="skills" className="mx-auto max-w-6xl px-6 py-24">
         <SectionHeading eyebrow="Capabilities" title="What I bring" />
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {profile.skills.map((g, i) => (
             <Reveal key={g.group} delay={i * 0.08} className="card p-7">
               <h3 className="font-mono text-xs uppercase tracking-[0.2em] text-cyan">{g.group}</h3>

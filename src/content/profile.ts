@@ -37,7 +37,27 @@ export const profile = {
   about: [
     "I'm the Director of the Research Services Office at the National Institute of Standards and Technology (NIST), where I oversee high-performance computing and laboratory automation, the Research Data and Computing Office, and Infrastructure Services, and lead the AI Enablement team that brings operational AI to the institute.",
     "Over 20+ years I've built technology organizations for scientific research and engineering institutions. At Quantinuum I was Global Head of IT and designed the architecture and infrastructure behind the world's first hybrid quantum supercomputer, a $50M program integrated with Japan's Fugaku. At CU Boulder's College of Engineering and Applied Science I ran IT for 11,000+ users and oversaw TeachEngineering.org, which reaches more than 4 million people a year.",
-    "The through-line is the same: build resilient, secure platforms that let researchers focus on discovery, and build teams that keep delivering long after the launch.",
+    "I'm a systems thinker. I look for strategies that line up today's work with tomorrow's goals, and I'm not satisfied by the status quo: real innovation usually gets stalled by what's comfortable. For more than a decade my focus has been impact, replacing operational stasis with ecosystems that are flexible, scalable, and aligned to the mission.",
+  ],
+
+  /** How J leads. Shown as cards under About. */
+  principles: [
+    {
+      title: "Systems thinking",
+      body: "Every decision sits inside a larger system. I design for where the organization needs to be in three years, not just next quarter.",
+    },
+    {
+      title: "IT ahead of the mission",
+      body: "Lasting partnerships with researchers, executives, and operations let me put technology in place before the need arrives.",
+    },
+    {
+      title: "Lead with empathy",
+      body: "Teams do their best work when they're mentored, trusted, and heard. I've grown teams from four to thirty on that principle.",
+    },
+    {
+      title: "Impact over inertia",
+      body: "I find energy in change. Doing more with limited resources is where the most creative engineering happens.",
+    },
   ],
 
   stats: [
@@ -67,14 +87,17 @@ export const profile = {
       start: "Mar 2023",
       end: "Aug 2025",
       summary:
-        "Led global IT strategy and operations across the US, EMEA, and APAC for a leading quantum computing company.",
+        "Led global IT strategy and operations across the US, EMEA, and APAC for a leading quantum computing company, driving a three-year roadmap that modernized infrastructure, security, and service delivery.",
       highlights: [
         "Designed the architecture and infrastructure for, and directed the $50M delivery of, the world's first hybrid quantum supercomputer, integrated with RIKEN's Fugaku",
         "Led a $22M global IT program with engineers, architects, and analysts across three regions",
         "Redesigned global hybrid cloud, SD-WAN, and edge infrastructure to segregate and secure production, development, and sensitive research environments",
         "Founded the IT PMO and grew the team from 11 to 30 in 14 months while cutting OPEX 15%",
         "Delivered $3M+ in annual savings through enterprise contract renegotiation and vendor consolidation",
-        "Directed the compliance roadmap for PII, CUI, PTI, and CIP data against CIS, ISO, and GDPR",
+        "Directed the compliance roadmap for PII, CUI, PTI, and CIP data against CIS, ISO, NIST, and GDPR in a national-security-sensitive setting",
+        "Integrated AI-driven solutions into IT operations and designed a dedicated AI HPC environment",
+        "Modernized service delivery with ITIL practices, ServiceNow, and device management (Jamf, Intune)",
+        "Partnered with physics, software, and electrical engineering research groups, plus Finance, HR, Legal, and Security, to make IT a mission-critical enabler",
       ],
     },
     {
@@ -83,12 +106,14 @@ export const profile = {
       start: "2019",
       end: "Mar 2023",
       summary:
-        "Directed IT strategy, budget, and operations for 11,000+ students, faculty, staff, and researchers.",
+        "Directed IT strategy, budget, and operations for 11,000+ students, faculty, staff, and researchers, leading a multidisciplinary team of 15 across systems, software development, and engineering.",
       highlights: [
-        "Oversaw the $3.8M NSF-funded TeachEngineering.org, serving 4M+ users a year",
-        "Led the college's cloud computing platform, launched in fall 2020 as a COVID-19 response",
-        "Engineered award-winning Azure scaling algorithms that saved $300K",
-        "Received the College of Engineering Outstanding Staff Award (2020–2021)",
+        "Designed and deployed an award-winning Azure Virtual Desktop platform for engineering education, used across four continents, with proprietary scaling algorithms that saved $300K",
+        "Oversaw the $3.8M NSF-funded TeachEngineering.org, serving about 4M users a year",
+        "Led a software engineering team building custom ASP.NET/C#/SQL ERP, point-of-sale, and digital signage systems that connected students to campus services",
+        "Built and ran on-premises hyperconverged infrastructure (Nutanix) for 7,000 engineering students, faculty, and staff",
+        "Brought in Power BI analytics, ITIL service management, and Atlassian tooling; kept the college compliant with FERPA and PCI DSS",
+        "Recognized with the CU System-Wide Innovation & Efficiency Award, the College of Engineering Outstanding Staff Award, and a Chancellor's Employee of the Year nomination (2020–2021)",
       ],
     },
     {
@@ -96,24 +121,37 @@ export const profile = {
       org: "University of Colorado Boulder · College of Engineering and Applied Science",
       start: "2016",
       end: "2019",
-      summary: "Set the college's technical architecture and data strategy.",
+      summary: "Set the college's technical architecture and data strategy, leading a team of nine across support, systems, and software development.",
       highlights: [
-        "Ran a hybrid-cloud strategy (Azure and Nutanix) with rigorous RTO/RPO standards that delivered seven years of zero downtime",
-        "Led data management and ETL to enable SQL and Power BI analytics",
+        "Designed multi-generation hybrid-cloud data center upgrades (Azure and Nutanix) with rigorous RTO/RPO standards: seven years with no unscheduled downtime",
+        "Redesigned backup and disaster recovery with cloud-based redundancy and replication",
+        "Led data lifecycle, ETL, and SQL architecture to enable Power BI analytics",
+        "Introduced Agile practices and a transparent roadmap that moved IT from reactive service to proactive partner",
+      ],
+    },
+    {
+      role: "Manager, Information Technology",
+      org: "University of Colorado Boulder · College of Engineering and Applied Science",
+      start: "2012",
+      end: "2016",
+      summary: "Built the college's IT operation from the ground up, leading a team of four.",
+      highlights: [
+        "Created the core infrastructure, policies, and service practices that took the department to enterprise-grade operations",
+        "Rolled out now business-critical services: Jira service desk, Confluence, self-service kiosks and point-of-sale tied into campus identity, digital signage, and monitoring",
+        "Moved server infrastructure to a high-availability Hyper-V cluster; served as the Windows Server and Active Directory authority",
       ],
     },
     {
       role: "Earlier career",
-      org: "Systems, networks, and IT management",
+      org: "Systems and network administration",
       start: "2003",
-      end: "2016",
-      summary: "Built the foundation in hands-on infrastructure and operations.",
+      end: "2012",
+      summary: "Built the foundation in hands-on infrastructure and operations, in the private sector and with the Department of Defense.",
       highlights: [
-        "Manager, Information Technology, University of Colorado Boulder (2012–2016)",
-        "Senior Systems and Network Administrator, Community Alternatives (2010–2012)",
+        "Senior Systems and Network Administrator, Community Alternatives (2010–2012): led a physical-to-virtual migration and core systems overhaul across a four-site, multi-state enterprise",
         "Systems and Network Administrator, United BioSource Corporation (2008–2010)",
         "Consultant and Technical Advisor, C&M Crating (2005–2008)",
-        "Lead Service Desk Administrator, U.S. Army (2003)",
+        "Lead Enterprise Service Desk Administrator, U.S. Army (2003), concurrent with undergraduate studies",
       ],
     },
   ] satisfies Experience[],
@@ -127,13 +165,13 @@ export const profile = {
       org: "University of Colorado Boulder, College of Engineering and Applied Science",
       year: "2020",
       category: "Cloud & Infrastructure",
-      role: "Director of IT · Led platform",
+      role: "Director of IT · Designed & deployed",
       summary:
-        "A rapid COVID-19 response that put more than 40 engineering software applications in the cloud, free to students, faculty, and staff from anywhere with an internet connection.",
+        "An award-winning Azure Virtual Desktop platform, built as a rapid COVID-19 response, that put more than 40 engineering applications in the cloud for students, faculty, and staff anywhere in the world.",
       impact: [
-        "Launched in fall 2020 as campus went remote",
-        "40+ licensed engineering applications available from any device",
-        "Removed the need for students to be in a physical computer lab",
+        "CU System-Wide Innovation & Efficiency Award (2020–2021)",
+        "40+ licensed engineering applications, used across four continents",
+        "$300K saved on initial investment through proprietary scaling algorithms",
       ],
       story: [
         {
@@ -145,17 +183,18 @@ export const profile = {
         {
           heading: "What we built",
           body: [
-            "A cloud computing environment that delivers the college's engineering software catalog to any internet-connected device, at no cost to students, faculty, or staff. It launched for the fall 2020 semester.",
+            "I designed and deployed a cloud computing environment on Azure Virtual Desktop that delivers the college's engineering software catalog to any internet-connected device, at no cost to students, faculty, or staff. It launched for the fall 2020 semester.",
+            "To keep it affordable, my team developed proprietary scaling algorithms that grow and shrink capacity with demand, saving $300K on the initial investment.",
           ],
         },
         {
           heading: "Why it mattered",
           body: [
-            "The platform kept instruction moving through the disruption and outlasted it: remote access to specialized software became a standing part of how the college supports its community.",
+            "The platform kept instruction moving through the disruption and outlasted it: remote access to specialized software became a standing part of how the college supports its community, with users on four continents. It earned a University of Colorado system-wide Innovation & Efficiency Award.",
           ],
         },
       ],
-      tags: ["Cloud", "Virtual desktops", "Higher ed", "Crisis response"],
+      tags: ["Azure Virtual Desktop", "Cloud", "Higher ed", "Crisis response"],
       links: [
         { label: "CU Boulder announcement", href: "https://www.colorado.edu/engineering/node/4593" },
       ],
@@ -173,6 +212,7 @@ export const profile = {
         "$50M mission-critical program delivered",
         "Quantum computer integrated with Fugaku for hybrid quantum–HPC workflows",
         "Went into operation at RIKEN's Wako campus in February 2025",
+        "Integrated frontier technology with existing global infrastructure across many stakeholders",
       ],
       story: [
         {
@@ -238,7 +278,7 @@ export const profile = {
   skills: [
     {
       group: "Leadership",
-      items: ["Executive strategy", "Global team building", "PMO founding", "Budget ownership", "Contract negotiation", "Stakeholder alignment"],
+      items: ["Executive strategy", "Global team building", "Mentorship", "PMO founding", "Budget ownership", "Contract negotiation", "Stakeholder alignment"],
     },
     {
       group: "Technology",
@@ -247,6 +287,10 @@ export const profile = {
     {
       group: "Governance",
       items: ["CUI & PII protection", "PTI", "CIP", "CIS & ISO", "GDPR", "FERPA", "PCI DSS", "ITIL v4"],
+    },
+    {
+      group: "Credentials",
+      items: ["CISSP (in progress)", "ITIL v4 Foundations", "Nutanix NCP", "Azure Essentials", "Power BI Data Modeling", "DevOps Foundations"],
     },
   ],
 };
