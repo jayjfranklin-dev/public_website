@@ -3,6 +3,7 @@ import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
+import { FabricBackground } from "@/components/FabricBackground";
 import { profile } from "@/content/profile";
 import { site } from "@/content/site";
 import "./globals.css";
@@ -37,6 +38,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en" className={`${GeistSans.variable} ${GeistMono.variable}`}>
       <body className="min-h-screen font-sans antialiased">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personLd) }} />
+        <FabricBackground />
         <Nav />
         <main>{children}</main>
         <Footer />
