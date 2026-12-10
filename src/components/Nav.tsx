@@ -8,8 +8,8 @@ import { profile } from "@/content/profile";
 import { site } from "@/content/site";
 
 const links = [
-  { href: "/#work", label: "Work" },
   { href: "/#experience", label: "Experience" },
+  { href: "/#work", label: "Work" },
   { href: "/personal", label: "Personal" },
   { href: "/writing", label: "Writing" },
   { href: "/#contact", label: "Contact" },
