@@ -10,5 +10,3 @@ Most of my career has been spent building platforms for other people. This site 
 It has two sides. The **professional** side covers the programs I've led and what they changed. The **personal** side is where I keep side projects, code, and writing that doesn't fit anywhere else.
 
 Longer essays live on my Substack and show up here automatically. Shorter notes, like this one, live here.
-
-*This is a starter post. Edit or delete `content/posts/hello-world.md` to replace it.*
