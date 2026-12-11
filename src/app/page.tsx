@@ -120,8 +120,9 @@ export default async function Home() {
         <section id="looking" className="mx-auto max-w-6xl px-6 py-24">
           <Reveal className="card relative overflow-hidden p-10 sm:p-14">
             <div aria-hidden className="pointer-events-none absolute -right-20 -top-20 h-72 w-72 rounded-full bg-violet/25 blur-[100px]" />
-            <p className="font-mono text-xs uppercase tracking-[0.25em] text-cyan">What I&apos;m looking for</p>
-            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-4xl">{profile.openTo.intro}</h2>
+            <p className="font-mono text-xs uppercase tracking-[0.25em] text-cyan">Open to</p>
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-4xl">{profile.openTo.heading}</h2>
+            <p className="mt-4 max-w-2xl text-lg leading-relaxed text-zinc-400">{profile.openTo.intro}</p>
             <ul className="mt-8 space-y-4">
               {profile.openTo.items.map((it) => (
                 <li key={it} className="flex gap-4 text-lg text-zinc-300">
