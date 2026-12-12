@@ -71,13 +71,16 @@ export const profile = {
     { value: "11→30", label: "team scaled in 14 months at Quantinuum" },
   ],
 
-  /** "What I'm looking for" section. Set show to false to hide it. */
+  /** "Open to" section. Set show to false to hide it. */
   openTo: {
     show: true,
-    intro: "I'm open to conversations about:",
+    heading: "Where I can help",
+    intro: "I'm always glad to talk with organizations taking AI seriously, whether that means a full-time role or a lighter-touch engagement.",
     items: [
       "AI leadership roles: Head, Director, or VP of AI, AI platforms, or AI transformation",
       "Technology leadership at AI-native companies",
+      "Fractional AI or technology leadership for teams that need senior direction without a full-time hire",
+      "Advisory roles on AI strategy, research computing, and responsible AI governance",
     ],
     note: "Based in Colorado, working remotely.",
   },
