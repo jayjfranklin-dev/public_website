@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { RetroPage } from "./RetroPage";
-import { CrackOverlay, fracture, playGlass } from "./glass";
+import { fracture, playGlass, preloadGlass } from "./glass";
 import { buildShards, dropShards } from "./shatter";
 
 const SEEN_KEY = "retro-intro-seen";
@@ -91,6 +91,7 @@ export function RetroIntro() {
       snap.current = p;
     };
     const warm = window.setTimeout(() => {
+      preloadGlass();
       take();
       loadEngine()
         .then((e) => window.setTimeout(() => !busy.current && e.warmUp(), 300))
@@ -130,21 +131,9 @@ export function RetroIntro() {
     const w = window.innerWidth, h = window.innerHeight;
     const scrollTop = root.scrollTop;
     const page = root.querySelector<HTMLElement>(".retro-page")!;
-    const { pieces, cracks } = fracture(x, y, w, h);
+    const { pieces } = fracture(x, y, w, h);
 
     playGlass();
-    const overlay = new CrackOverlay(layer, cracks, { x, y }, w, h);
-    overlay.start();
-    root.animate(
-      [
-        { transform: "translate(0,0)" },
-        { transform: "translate(-5px,3px)" },
-        { transform: "translate(4px,-2px)" },
-        { transform: "translate(-1px,1px)" },
-        { transform: "translate(0,0)" },
-      ],
-      { duration: 160 },
-    );
     const t0 = performance.now();
 
     try {
@@ -154,8 +143,6 @@ export function RetroIntro() {
       if (!shot) shot = snapshot(page, scrollTop);
       const s = await withTimeout(shot, 2500);
       if (s.w !== w || s.h !== h) throw new Error("resized");
-      // Let the cracks spread across the glass for a beat before it gives way.
-      await sleep(Math.max(0, 200 - (performance.now() - t0)));
       await engine.runGlass({
         parent: layer,
         page: s.canvas,
@@ -164,17 +151,14 @@ export function RetroIntro() {
         w,
         h,
         onShown: () => (root.style.visibility = "hidden"),
-        onRelease: () => overlay.fadeOut(),
       });
     } catch {
       // No WebGL (or it failed): fall back to clipped copies of the page.
-      await sleep(Math.max(0, 200 - (performance.now() - t0)));
+      await sleep(Math.max(0, 120 - (performance.now() - t0)));
       const els = buildShards(layer, page, pieces, w, h, scrollTop);
       root.style.visibility = "hidden";
-      overlay.fadeOut();
       await dropShards(els, { x, y }, h).catch(() => {});
     }
-    overlay.dispose();
     finish();
   }, []);
 
