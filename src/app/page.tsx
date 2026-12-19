@@ -10,6 +10,7 @@ import { SocialLinks } from "@/components/SocialLinks";
 import { profile } from "@/content/profile";
 import { site } from "@/content/site";
 import { getAllWriting } from "@/lib/writing";
+import { RetroIntro, introGateScript } from "@/components/retro/RetroIntro";
 
 export const revalidate = 3600;
 
@@ -18,6 +19,8 @@ export default async function Home() {
 
   return (
     <>
+      <script dangerouslySetInnerHTML={{ __html: introGateScript }} />
+      <RetroIntro />
       <Hero />
 
       <section id="about" className="mx-auto max-w-6xl px-6 py-24">
